@@ -1,0 +1,11 @@
+<h3><%= count %> последних новостей в категории <%= category %></h3>
+<dl>
+<% if (news && news.length > 0) { %>
+    <% news.forEach(function(item) { %>
+     <dt><%= item.title %></dt>
+     <dd><%= item.description %></dd>
+    <% }); %>
+<% } else { %>
+     <dt>Новости не найдены</dt>
+<% } %>
+</dl>
